@@ -349,16 +349,6 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-## 👩‍💻 Author
-
-**Arushi Sharma**
-
-B.Tech Computer Science & Engineering
-
-Interested in Artificial Intelligence, Machine Learning, Generative AI, and building impactful software products.
-
-- GitHub: [@10Arushisharma](https://github.com/10Arushisharma)
-
 ---
 
 <p align="center">
